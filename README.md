@@ -6,6 +6,10 @@
 
 Una plataforma de orquestación de IA minimalista y de alto rendimiento diseñada para centralizar el acceso a múltiples proveedores (Groq, Cerebras, OpenRouter) bajo una única interfaz segura y resiliente.
 
+## Vista Previa de la Interfaz
+
+![Demostración de Interfaz](interfaz.png)
+
 ## Características Principales
 
 - **Orquestación Inteligente:** Equilibrio de carga (Round-Robin) y reintentos automáticos (Failover) entre proveedores.
@@ -25,7 +29,10 @@ Una plataforma de orquestación de IA minimalista y de alto rendimiento diseñad
 ### Requisitos Previos
 
 - [Bun Runtime](https://bun.sh/) (v1.0 o superior)
-- Conexión a Internet para el acceso a las APIs de los proveedores.
+- API Keys de los proveedores (Versiones Gratuitas disponibles):
+    - **Groq:** [console.groq.com/keys](https://console.groq.com/keys)
+    - **Cerebras:** [cloud.cerebras.ai](https://cloud.cerebras.ai/platform/org_cn9m3y39ntwpc2y49fcyjx45/apikeys)
+    - **OpenRouter:** [openrouter.ai/settings/keys](https://openrouter.ai/settings/keys)
 
 ### Configuración del Servidor (Backend)
 
@@ -41,7 +48,7 @@ Una plataforma de orquestación de IA minimalista y de alto rendimiento diseñad
     ```bash
     cp .env.example .env
     ```
-    *Edita el archivo `.env` e inserta tus claves API (Groq, Cerebras, OpenRouter).*
+    *Edita el archivo `.env` e inserta tus claves API.*
 4.  Inicia el motor:
     ```bash
     bun index.ts
