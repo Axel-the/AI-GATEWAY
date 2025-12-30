@@ -73,7 +73,7 @@ Una plataforma de orquestación de IA minimalista y de alto rendimiento diseñad
 
 ## 📄 Licencia
 
-Este proyecto es privado y se distribuye bajo fines de desarrollo.
+Este proyecto es publico y se distribuye bajo fines de desarrollo.
 
 ---
 *Desarrollado para el despliegue de soluciones de IA de alto rendimiento.*
